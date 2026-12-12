@@ -336,7 +336,7 @@
     {"id": "OPTIMA_MIS_CAT_3", "path": "Engine.Misfires", "fmt": {"bix": 192, "len": 16, "blsb": true, "max": 65535, "unit": "scalar" }, "name": "Misfires harmful for catalyst cylinder 3"},
     {"id": "OPTIMA_MIS_CAT_4", "path": "Engine.Misfires", "fmt": {"bix": 208, "len": 16, "blsb": true, "max": 65535, "unit": "scalar" }, "name": "Misfires harmful for catalyst cylinder 4"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"21": "20"}, "freq": 1,
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"21": "20"}, "freq": 1, "dbgfilter": { "to": 2011, "from": 2013 },
   "signals": [
     {"id": "OPTIMA_CAM_INT_POS_ACT",            "path": "Engine", "fmt": {"bix": 72,  "len": 8, "max": 155,              "mul": 3,  "div": 8,  "add": 60,  "unit": "degrees" }, "name": "Camshaft intake position, actual"},
     {"id": "OPTIMA_CAM_EXH_POS_ACT",            "path": "Engine", "fmt": {"bix": 80,  "len": 8, "max": -40, "min": -135, "mul": -3, "div": 8,  "add": -40, "unit": "degrees" }, "name": "Camshaft exhaust position, actual"},
@@ -367,7 +367,7 @@
     {"id": "OPTIMA_CYL_3_INJ_TIME_1ST", "path": "Engine", "fmt": {"bix": 296, "len": 16, "blsb": true, "max": 262.14,                           "mul": 4,     "div": 1000,                "unit": "milliseconds" }, "name": "Cylinder 3 injection time, 1st pulse"},
     {"id": "OPTIMA_CYL_4_INJ_TIME_1ST", "path": "Engine", "fmt": {"bix": 312, "len": 16, "blsb": true, "max": 262.14,                           "mul": 4,     "div": 1000,                "unit": "milliseconds" }, "name": "Cylinder 4 injection time, 1st pulse"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"21": "27"}, "freq": 5,
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"21": "27"}, "freq": 5, "dbgfilter": { "to": 2011, "from": 2013 },
   "signals": [
     {"id": "OPTIMA_BAT_CURRENT_BATSENS_7E0_7E0_27", "path": "Battery", "fmt": {"bix": 48,  "len": 16, "max": 3276,  "min": -3276, "div": 10,               "sign": true, "unit": "amps"    }, "name": "Battery current, battery sensor"},
     {"id": "OPTIMA_BAT_V_BATSENS_7E0_7E0_27",       "path": "Battery", "fmt": {"bix": 64,  "len": 16, "max": 71.53,               "div": 1000, "add": 6,                 "unit": "volts"   }, "name": "Battery voltage, battery sensor"},
