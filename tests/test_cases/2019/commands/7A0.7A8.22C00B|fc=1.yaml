@@ -11,14 +11,14 @@ test_cases:
     7A82201009B4301009B
     7A823430100AAAAAAAA
 - expected_values:
-    Optima_TP_FL: 31.6
-    Optima_TP_FR: 32.6
-    Optima_TP_RL: 33.4
-    Optima_TP_RR: 32.2
+    Optima_TP_FL: 30.8
+    Optima_TP_FR: 28.6
+    Optima_TP_RL: 30.8
+    Optima_TP_RR: 30.8
   response: |-
     7A8101762C00BFFFF00
-    7A821009E410100A346
-    7A8220100A7420100A1
+    7A821009A4601008F46
+    7A82201009A4001009A
     7A823400100AAAAAAAA
 - expected_values:
     Optima_TP_FL: 32
