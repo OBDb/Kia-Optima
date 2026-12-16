@@ -12,14 +12,34 @@ test_cases:
     7A823430100AAAAAAAA
 - expected_values:
     Optima_TP_FL: 30.8
-    Optima_TP_FR: 28.6
+    Optima_TP_FR: 26.6
+    Optima_TP_RL: 29.4
+    Optima_TP_RR: 32
+  response: |-
+    7A8101762C00BFFFF00
+    7A821009A460100853B
+    7A8220100933B0100A0
+    7A823470100AAAAAAAA
+- expected_values:
+    Optima_TP_FL: 30.8
+    Optima_TP_FR: 26.6
     Optima_TP_RL: 30.8
     Optima_TP_RR: 30.8
   response: |-
     7A8101762C00BFFFF00
-    7A821009A4601008F46
+    7A821009A460100853B
     7A82201009A4001009A
     7A823400100AAAAAAAA
+- expected_values:
+    Optima_TP_FL: 31.2
+    Optima_TP_FR: 28.2
+    Optima_TP_RL: 30.6
+    Optima_TP_RR: 31.8
+  response: |-
+    7A8101762C00BFFFF00
+    7A821009C4701008D40
+    7A8220100993E01009F
+    7A823470100AAAAAAAA
 - expected_values:
     Optima_TP_FL: 32
     Optima_TP_FR: 32.6
@@ -80,16 +100,6 @@ test_cases:
     7A82100A4340100B034
     7A8220100A3340100AE
     7A823340100AAAAAAAA
-- expected_values:
-    Optima_TP_FL: 33.8
-    Optima_TP_FR: 34
-    Optima_TP_RL: 34.8
-    Optima_TP_RR: 33.8
-  response: |-
-    7A8101762C00BFFFF00
-    7A82100A94D0100AA50
-    7A8220100AE490100A9
-    7A823490100AAAAAAAA
 - expected_values:
     Optima_TP_FL: 34.4
     Optima_TP_FR: 36.8
