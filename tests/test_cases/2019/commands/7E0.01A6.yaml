@@ -13,5 +13,5 @@ test_cases:
     ODO: 200396.8
   response: 7E80641A6001E9400
 - expected_values:
-    ODO: 200448.2
-  response: 7E80641A6001E9602
+    ODO: 200499.7
+  response: 7E80641A6001E9805
