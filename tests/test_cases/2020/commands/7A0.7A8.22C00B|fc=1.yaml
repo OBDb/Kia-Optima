@@ -1,6 +1,16 @@
 command_id: 7A0.7A8.22C00B|fc=1
 test_cases:
 - expected_values:
+    Optima_TP_FL: 32.6
+    Optima_TP_FR: 34.2
+    Optima_TP_RL: 34
+    Optima_TP_RR: 35.4
+  response: |-
+    7A8101762C00BFFFF00
+    7A82100A3330100AB34
+    7A8220100AA330100B1
+    7A823340100AAAAAAAA
+- expected_values:
     Optima_TP_FL: 32.8
     Optima_TP_FR: 34.2
     Optima_TP_RL: 34
